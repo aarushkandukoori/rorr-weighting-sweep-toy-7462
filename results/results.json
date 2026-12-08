@@ -1,0 +1,14 @@
+{
+  "seed": 7,
+  "n_sim": 20000,
+  "acd_gauss_c0": 1.2915,
+  "gap_gauss_c0": 0.0015,
+  "gap_gauss_cm3": -0.0028,
+  "gap_gauss_cp3": -0.5429,
+  "simgap_gauss_c0": 0.0009,
+  "simgap_gauss_cp3": -0.5474,
+  "gap_skew_c0": -0.258,
+  "wpart_skew_c0": 0.0,
+  "epart_skew_c0": -0.258,
+  "plot_backend": "stdlib"
+}
